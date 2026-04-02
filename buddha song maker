@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Buddha Song Maker</title>
+</head>
+<body style="text-align:center; font-family:sans-serif; background:#0f172a; color:white;">
+
+<h1>🧘 Buddha Song Maker</h1>
+<p>Create peaceful music ideas</p>
+
+<textarea id="text" style="width:70%;height:100px;">
+Peaceful Buddha meditation music, calm flute, spiritual vibe
+</textarea>
+
+<br><br>
+<button onclick="gen()" style="padding:10px;">Generate</button>
+
+<h2 id="out"></h2>
+
+<script>
+function gen(){
+  let t = document.getElementById("text").value;
+  document.getElementById("out").innerHTML =
+  "🎶 " + t + "<br>👉 Use this in Suno AI";
+}
+</script>
+
+</body>
+</html>
